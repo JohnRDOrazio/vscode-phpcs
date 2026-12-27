@@ -249,6 +249,6 @@
 		"tsx": "^4.23.15"
 	},
 	"dependencies": {
-		"vscode-languageclient": "^11.0.1"
+		"vscode-languageclient": "^12.0.0"
 	}
 }
